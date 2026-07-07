@@ -4,7 +4,7 @@ As captain, Dhoni is the only one to have won all the ICC trophies in white-ball
 
 
 Here I have created a Tribute Page for MS Dhoni do check it out...
-👉 https://lnkd.in/gtjBXArd 🌟
+👉 https://d1vyamishra.github.io/Ms-Dhoni/ 🌟
 
 Still need to work on the responsiveness of the website and yes It’s a prototype..
 
