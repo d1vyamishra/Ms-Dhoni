@@ -8,5 +8,4 @@ Here I have created a Tribute Page for MS Dhoni do check it out...
 
 Still need to work on the responsiveness of the website and yes It’s a prototype..
 
-it is the task of Virtual web dev & design Internship.
 
